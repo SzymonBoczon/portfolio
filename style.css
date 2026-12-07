@@ -100,7 +100,7 @@
 
     /* Home Lab */
     .lab-layout {
-      margin-top: 5px;
+      margin-top: 24px;
       display: grid;
       grid-template-columns: 1fr 1.4fr;
       gap: 32px;
